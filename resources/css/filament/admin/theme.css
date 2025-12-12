@@ -1,0 +1,46 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+@config 'tailwind.config.js';
+
+/* Personnalisation des couleurs */
+:root {
+    --primary: #1E40AF;
+    --secondary: #9333EA;
+}
+
+/* Styles personnalisés pour Filament */
+.fi-sidebar-nav {
+    @apply bg-gradient-to-b from-primary/5 to-secondary/5;
+}
+
+.fi-sidebar-item-button:hover {
+    @apply bg-primary/10;
+}
+
+.fi-sidebar-item-button.active {
+    @apply bg-primary text-white;
+}
+
+/* Boutons personnalisés */
+.fi-btn-primary {
+    @apply bg-primary hover:bg-secondary transition-colors duration-300;
+}
+
+/* Cartes */
+.fi-section {
+    @apply shadow-lg border-l-4 border-primary/50;
+}
+
+/* Tables */
+.fi-ta-header {
+    @apply bg-gradient-to-r from-primary/10 to-secondary/10;
+}
+
+.fi-ta-row:hover {
+    @apply bg-primary/5;
+}
+
+/* Stats widgets */
+.fi-wi-stats-overview-stat {
+    @apply shadow-md hover:shadow-xl transition-shadow duration-300;
+}
